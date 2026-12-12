@@ -4,6 +4,6 @@
 // publishable key 는 공개돼도 되는 키입니다. (secret key 는 절대 넣지 마세요!)
 // =====================================================================
 window.APP_CONFIG = {
-  SUPABASE_URL: 'https://여기에-프로젝트-주소.supabase.co',
-  SUPABASE_KEY: 'sb_publishable_여기에-키'
+  SUPABASE_URL: 'https://kdabfuggjwcwnfgiinkj.supabase.co',
+  SUPABASE_KEY: 'sb_publishable_aKnfnorQaUnhcRpU1K8HAw_3-H5O72_'
 };
